@@ -1,0 +1,11 @@
+D:\MyDocuments\Visual Studio 2022\Projects\IntegralCalculationLib\bin\Debug\net8.0\IntegralCalculationLib.deps.json
+D:\MyDocuments\Visual Studio 2022\Projects\IntegralCalculationLib\bin\Debug\net8.0\IntegralCalculationLib.dll
+D:\MyDocuments\Visual Studio 2022\Projects\IntegralCalculationLib\bin\Debug\net8.0\IntegralCalculationLib.pdb
+D:\MyDocuments\Visual Studio 2022\Projects\IntegralCalculationLib\obj\Debug\net8.0\IntegralCalculationLib.GeneratedMSBuildEditorConfig.editorconfig
+D:\MyDocuments\Visual Studio 2022\Projects\IntegralCalculationLib\obj\Debug\net8.0\IntegralCalculationLib.AssemblyInfoInputs.cache
+D:\MyDocuments\Visual Studio 2022\Projects\IntegralCalculationLib\obj\Debug\net8.0\IntegralCalculationLib.AssemblyInfo.cs
+D:\MyDocuments\Visual Studio 2022\Projects\IntegralCalculationLib\obj\Debug\net8.0\IntegralCalculationLib.csproj.CoreCompileInputs.cache
+D:\MyDocuments\Visual Studio 2022\Projects\IntegralCalculationLib\obj\Debug\net8.0\IntegralCalculationLib.dll
+D:\MyDocuments\Visual Studio 2022\Projects\IntegralCalculationLib\obj\Debug\net8.0\refint\IntegralCalculationLib.dll
+D:\MyDocuments\Visual Studio 2022\Projects\IntegralCalculationLib\obj\Debug\net8.0\IntegralCalculationLib.pdb
+D:\MyDocuments\Visual Studio 2022\Projects\IntegralCalculationLib\obj\Debug\net8.0\ref\IntegralCalculationLib.dll

@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "LZ4S/YyDBrU=",
+  "success": true,
+  "projectFilePath": "D:\\MyDocuments\\Visual Studio 2022\\Projects\\IntegralCalculation\\IntegralCalculation.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Alex\\.nuget\\packages\\microsoft.dotnet.ilcompiler\\8.0.19\\microsoft.dotnet.ilcompiler.8.0.19.nupkg.sha512",
+    "C:\\Users\\Alex\\.nuget\\packages\\microsoft.net.illink.tasks\\8.0.19\\microsoft.net.illink.tasks.8.0.19.nupkg.sha512",
+    "C:\\Users\\Alex\\.nuget\\packages\\runtime.win-x64.microsoft.dotnet.ilcompiler\\8.0.19\\runtime.win-x64.microsoft.dotnet.ilcompiler.8.0.19.nupkg.sha512"
+  ],
+  "logs": []
+}

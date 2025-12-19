@@ -1,0 +1,12 @@
+D:\ShootingApp\ShootingLib\bin\Debug\net8.0\ShootingLib.deps.json
+D:\ShootingApp\ShootingLib\bin\Debug\net8.0\ShootingLib.dll
+D:\ShootingApp\ShootingLib\bin\Debug\net8.0\ShootingLib.pdb
+D:\ShootingApp\ShootingLib\obj\Debug\net8.0\ShootingLib.GeneratedMSBuildEditorConfig.editorconfig
+D:\ShootingApp\ShootingLib\obj\Debug\net8.0\ShootingLib.AssemblyInfoInputs.cache
+D:\ShootingApp\ShootingLib\obj\Debug\net8.0\ShootingLib.AssemblyInfo.cs
+D:\ShootingApp\ShootingLib\obj\Debug\net8.0\ShootingLib.csproj.CoreCompileInputs.cache
+D:\ShootingApp\ShootingLib\obj\Debug\net8.0\ShootingLib.dll
+D:\ShootingApp\ShootingLib\obj\Debug\net8.0\refint\ShootingLib.dll
+D:\ShootingApp\ShootingLib\obj\Debug\net8.0\ShootingLib.pdb
+D:\ShootingApp\ShootingLib\obj\Debug\net8.0\ref\ShootingLib.dll
+D:\ShootingApp\ShootingLib\obj\Debug\net8.0\ShootingLib.sourcelink.json
